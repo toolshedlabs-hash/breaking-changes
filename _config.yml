@@ -1,0 +1,16 @@
+title: Dependency Breaking Changes Index
+description: >-
+  An open, honestly sourced index of the real breaking changes in major version
+  upgrades of popular npm and PyPI packages, with the exact API changes and what
+  to do about each one.
+theme: jekyll-theme-cayman
+url: "https://toolshedlabs-hash.github.io"
+baseurl: "/breaking-changes"
+lang: en
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+# README is for people browsing the repo on GitHub; index.md is the site homepage.
+exclude:
+  - README.md
+  - LICENSE

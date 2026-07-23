@@ -19,10 +19,13 @@ can check it yourself.
 | commander | 11.1.0 to 12.0.0 | 7 | [commander 11.x to 12.0.0](./commander-11-to-12.md) |
 | eslint | 8.57.0 to 9.0.0 | 13 | [eslint 8.x to 9.0.0](./eslint-8-to-9.md) |
 | express | 4.21.2 to 5.1.0 | 32 | [express 4.x to 5.1.0](./express-4-to-5.md) |
+| next | 14.2.0 to 15.0.0 | 21 | [next 14.x to 15.0.0](./next-14-to-15.md) |
 | prisma | 5.22.0 to 6.0.0 | 7 | [prisma 5.x to 6.0.0](./prisma-5-to-6.md) |
 | react | 18.3.1 to 19.0.0 | 28 | [react 18.x to 19.0.0](./react-18-to-19.md) |
+| redux | 4.2.1 to 5.0.0 | 7 | [redux 4.x to 5.0.0](./redux-4-to-5.md) |
 | tailwindcss | 3.4.17 to 4.0.0 | 28 | [tailwindcss 3.x to 4.0.0](./tailwindcss-3-to-4.md) |
 | vite | 5.4.0 to 6.0.0 | 4 | [vite 5.x to 6.0.0](./vite-5-to-6.md) |
+| webpack | 4.47.0 to 5.0.0 | 25 | [webpack 4.x to 5.0.0](./webpack-4-to-5.md) |
 | zod | 3.25.0 to 4.0.0 | 35 | [zod 3.x to 4.0.0](./zod-3-to-4.md) |
 
 ## PyPI
@@ -30,6 +33,7 @@ can check it yourself.
 | Package | Version jump | Breaking changes found | Page |
 | --- | --- | --- | --- |
 | numpy | 1.26.4 to 2.0.0 | 29 | [numpy 1.x to 2.0.0](./numpy-1-to-2.md) |
+| pillow | 10.4.0 to 11.0.0 | 5 | [pillow 10.x to 11.0.0](./pillow-10-to-11.md) |
 | pydantic | 1.10.15 to 2.0.0 | 26 | [pydantic 1.x to 2.0.0](./pydantic-1-to-2.md) |
 | urllib3 | 1.26.20 to 2.0.0 | 19 | [urllib3 1.x to 2.0.0](./urllib3-1-to-2.md) |
 
